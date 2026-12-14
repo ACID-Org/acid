@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v2.png" alt="ACID: Assembleia de Cibersegurança e Inteligência Digital" width="100%">
+  <img src="assets/banner-v3.webp" alt="ACID: Assembleia de Cibersegurança e Inteligência Digital" width="100%">
 </p>
 
 # ACID
