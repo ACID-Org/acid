@@ -6,10 +6,9 @@ Este repositório reúne a documentação que define a identidade, missão, orga
 
 ## Documentos
 
-- 📖 [MANIFESTO.md](MANIFESTO.md) — Por que a ACID existe?
-- 🗺️ ROADMAP.md *(em breve)* — Objetivos e próximos passos.
-- 🤝 [CONTRIBUTING.md](CONTRIBUTING.md) — Como contribuir.
-- 📜 CODE_OF_CONDUCT.md *(em breve)* — Diretrizes da comunidade.
+- 📖 [MANIFESTO.md](MANIFESTO.md): Por que a ACID existe?
+- 🤝 [CONTRIBUTING.md](CONTRIBUTING.md): Como contribuir.
+- 📜 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md): Diretrizes da comunidade.
 
 ## Nossa missão
 
@@ -18,5 +17,3 @@ Construir uma comunidade colaborativa para aprender, pesquisar e desenvolver sol
 ## Nossa filosofia
 
 > Aprendemos juntos. Construímos juntos. Hackeamos juntos.
-
-> Testando o fluxo de contribuição da ACID.

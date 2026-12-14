@@ -44,3 +44,4 @@ git add .
 git commit -m "tipo: descrição da alteração"
 
 git push -u origin tipo/minha-alteracao
+```
