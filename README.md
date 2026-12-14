@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="ACID: Assembleia de Cibersegurança e Inteligência Digital" width="100%">
+</p>
+
 # ACID
 
 Bem-vindo ao repositório institucional da **ACID**.
